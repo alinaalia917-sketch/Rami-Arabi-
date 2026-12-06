@@ -1,0 +1,6 @@
+{
+  "name": "Rami Arabi Beauty Salon",
+  "description": "Ultra-luxury women's beauty lounge at Anantara Downtown Dubai Hotel, Business Bay. Featuring Official Kérastase UAE Brand Ambassador Rami Arabi and a dedicated Private Hijabi VIP Suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
